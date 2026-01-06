@@ -1,0 +1,89 @@
+/* Container utama Swiper */
+.swiper-container {
+  width: 100%;
+  overflow: hidden;
+  padding: 1rem 0;
+}
+
+/* Wrapper slide */
+.swiper-wrapper {
+  display: flex;
+  width: 100%;
+}
+
+/* Slide */
+.swiper-slide {
+  width: 100% !important;
+  min-width: 100%;
+  box-sizing: border-box;
+  padding: 0 10px; /* beri jarak antar slide jika spaceBetween dipakai */
+  display: flex;
+  justify-content: center;
+}
+
+/* Card di dalam slide */
+.swiper-slide .card {
+  width: 100%;
+  max-width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 2rem;
+  border-radius: 1rem;
+  background: linear-gradient(to right, #3b416f, #2a2f4a);
+  color: #fff;
+  height: 260px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
+
+/* Card background tambahan */
+.swiper-card-advance-bg {
+  background: linear-gradient(135deg, #2a009d, #6c0068);
+  border-radius: 0.5rem;
+  padding: 2rem;
+  color: #fff;
+}
+
+/* Text badge */
+.website-analytics-text-bg {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 0.875rem;
+  color: #fff;
+}
+
+/* Gambar di card */
+.card-website-analytics-img {
+  max-height: 150px;
+  max-width: 100%;
+  height: auto;
+}
+
+.swiper-container,
+.swiper-wrapper,
+.swiper-slide {
+  scroll-behavior: smooth;
+}
+
+.swiper-pagination {
+  position: relative;
+  margin-top: 0,5rem;
+}
+
+.hover-shadow-glow {
+  background-color: #f8f9fa; /* tetap terang seperti bg-light */
+  transition: all 0.3s ease;
+  border: 1px solid #dee2e6;
+}
+
+.hover-shadow-glow:hover {
+  background-color: #ffffff;
+  box-shadow: 0 0 18px rgba(33, 37, 41, 0.15); /* efek glow */
+  transform: translateY(-4px);
+  border-color: #ced4da;
+  cursor: pointer;
+}
+
+

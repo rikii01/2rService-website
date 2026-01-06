@@ -1,0 +1,5 @@
+# uploads/produk/.htaccess
+<FilesMatch "\.(php|js|py|sh)$">
+  Order Allow,Deny
+  Deny from all
+</FilesMatch>

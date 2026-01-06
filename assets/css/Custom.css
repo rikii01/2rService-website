@@ -1,0 +1,147 @@
+.card-produk {
+  background-color: #ffffff; /* tetap terang seperti bg-light */
+  transition: all 0.3s ease;
+  border: 1px solid #14d2fd ;
+}
+
+.card-produk:hover {
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 0 20px #00a6cb ; /* efek glow */
+  transform: translateY(-4px);
+  border-color: #010203;
+  cursor: pointer;
+  transform: scale(1.03);
+}
+
+.card-riwayat {
+  background-color: #ffffff; /* tetap terang seperti bg-light */
+  transition: all 0.3s ease;
+  border: 1px solid #7514fd ;
+}
+
+.card-riwayat:hover {
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 0 20px #7514fd ; /* efek glow */
+  transform: translateY(-4px);
+  border-color: #010203;
+  cursor: pointer;
+  transform: scale(1.03);
+}
+
+.card-maps {
+  background-color: #ffffff; /* tetap terang seperti bg-light */
+  transition: all 0.3s ease;
+  border: 1px solid #005b90 ;
+}
+
+.card-maps:hover {
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 0 20px #005b90 ; /* efek glow */
+  transform: translateY(-4px);
+  border-color: #010203;
+  cursor: pointer;
+  transform: scale(1.03);
+}
+
+.card-maps .map-container {
+  width: 100%;
+  height: 100%;
+  min-height: 200px;
+  border-radius: 0.5rem;
+  overflow: hidden;
+}
+
+.card-maps iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+  display: block;
+}
+
+.promo-card {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.bg-video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.promo-content {
+  position: relative;
+  z-index: 2;
+  padding: 1rem;
+  width: 60%;
+  color: #fff;
+}
+
+.promo-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color:#fff;
+  font-weight: bold;
+  margin-bottom: 0.7rem;
+}
+
+.promo-desc {
+  font-size: 0.9rem;
+  color: #f0f0f0;
+}
+
+.promo-card-operator {
+  position: relative;
+  overflow: hidden;
+  color: #fff;
+}
+
+.promo-card-operator .video-bg {
+  position: absolute;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+  object-fit: cover;
+  z-index: 1;
+}
+
+.promo-card-operator {
+  background-color: #ffffff; /* tetap terang seperti bg-light */
+  transition: all 0.3s ease;
+  border: 1px solid #000000 ;
+}
+
+.promo-card-operator:hover {
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 0 20px #000000 ; /* efek glow */
+  transform: translateY(-4px);
+  border-color: #000000;
+  cursor: pointer;
+  transform: scale(1.03);
+}
+
+.promo-card {
+  background-color: #ffffff; /* tetap terang seperti bg-light */
+  transition: all 0.3s ease;
+  border: 1px solid #000000 ;
+}
+
+.promo-card:hover {
+  background-color: rgb(255, 255, 255);
+  box-shadow: 0 0 20px #000000 ; /* efek glow */
+  transform: translateY(-4px);
+  border-color: #000000;
+  cursor: pointer;
+  transform: scale(1.03);
+}
+
+
+
+
+
